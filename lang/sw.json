@@ -1,0 +1,17 @@
+{
+  "name": "Kiswahili",
+  "banner_base_url": "Katika dirisha hili Claude Code inawasiliana na {host}: Remote Control, vipindi vya wingu, mshauri na mipangilio ya shirika lako inayosimamiwa na seva haifanyi kazi hapa. Dirisha lako la kawaida la Claude linaviweka vyote.",
+  "banner_rules": "Kanuni za dirisha hili zinatoka: {sources}.",
+  "banner_key": "Ufunguo husomwa kutoka kwenye keychain ya mfumo dirisha linapofunguliwa; haandikwi kamwe kwenye faili.",
+  "red_window": "Dirisha jekundu: modeli inaendeshwa kwenye kompyuta hii, wingu la Ollama limezimwa na Claude Code haitumi nje kitu kisichohitajika. Remote Control imezimwa kwenye dirisha hili tu.",
+  "doctor_remote_ok": "Remote Control: inapatikana kwa mpangilio huu.",
+  "doctor_remote_off": "Remote Control: haipatikani hapa - {why}.",
+  "doctor_base": "Maombi yanaenda kwa: {where}.",
+  "doctor_rules": "Kanuni zinazotawala kompyuta hii: {sources}.",
+  "doctor_advisor_off": "Mshauri: amezimwa hapa - {why}.",
+  "policy_denied": "Sera ya kampuni hairuhusu {vendor} ({why}).",
+  "crew_refused": "{member} hajaanzishwa: {why}.",
+  "gateway_people": "Lango ni kwa ajili ya hati na CI pekee: nyuma yake watu wangepoteza Remote Control na kanuni za shirika. Watu hupewa dirisha la wasifu badala yake.",
+  "local_none": "Hakuna seva ya modeli ya ndani inayojibu kwenye kompyuta hii (zilizojaribiwa: {tried}).",
+  "local_load": "{model}: tokeni {single} kwa sekunde kwa ombi moja, {total} kukiwa na {n} kwa wakati mmoja - inatosha kwa watu wapatao {people} wanaofanya kazi na wakala."
+}

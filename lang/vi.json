@@ -1,0 +1,17 @@
+{
+  "name": "Tiếng Việt",
+  "banner_base_url": "Trong cửa sổ này Claude Code làm việc với {host}: Remote Control, phiên đám mây, advisor và các cài đặt do máy chủ quản lý của tổ chức bạn không hoạt động ở đây. Cửa sổ Claude thông thường của bạn vẫn giữ tất cả.",
+  "banner_rules": "Quy tắc trong cửa sổ này đến từ: {sources}.",
+  "banner_key": "Khóa được đọc từ chuỗi khóa của hệ thống khi cửa sổ mở; nó không bao giờ được ghi vào tệp.",
+  "red_window": "Cửa sổ đỏ: mô hình chạy ngay trên máy này, đám mây của Ollama tắt và Claude Code không gửi ra ngoài bất cứ thứ gì không cần thiết. Remote Control chỉ tắt trong cửa sổ này.",
+  "doctor_remote_ok": "Remote Control: dùng được với thiết lập này.",
+  "doctor_remote_off": "Remote Control: không dùng được ở đây - {why}.",
+  "doctor_base": "Yêu cầu được gửi tới: {where}.",
+  "doctor_rules": "Các quy tắc áp dụng cho máy này: {sources}.",
+  "doctor_advisor_off": "Advisor: tắt ở đây - {why}.",
+  "policy_denied": "Chính sách công ty không cho phép {vendor} ({why}).",
+  "crew_refused": "{member} chưa được khởi động: {why}.",
+  "gateway_people": "Gateway chỉ dành cho script và CI: đi qua nó, mọi người sẽ mất Remote Control và quy tắc của tổ chức. Vì vậy mọi người dùng cửa sổ hồ sơ thay thế.",
+  "local_none": "Không có máy chủ mô hình cục bộ nào phản hồi trên máy này (đã thử: {tried}).",
+  "local_load": "{model}: {single} token mỗi giây cho một yêu cầu, {total} khi có {n} yêu cầu cùng lúc - đủ cho khoảng {people} người làm việc với agent."
+}

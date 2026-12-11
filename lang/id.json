@@ -1,0 +1,17 @@
+{
+  "name": "Bahasa Indonesia",
+  "banner_base_url": "Di jendela ini Claude Code berkomunikasi dengan {host}: Remote Control, sesi cloud, advisor, dan pengaturan organisasi Anda yang dikelola server tidak berfungsi di sini. Jendela Claude biasa Anda tetap memilikinya semua.",
+  "banner_rules": "Aturan di jendela ini berasal dari: {sources}.",
+  "banner_key": "Kunci dibaca dari keychain sistem saat jendela dibuka; kunci tidak pernah ditulis ke file.",
+  "red_window": "Jendela merah: model berjalan di komputer ini, cloud Ollama dimatikan, dan Claude Code tidak mengirim apa pun yang tidak perlu. Remote Control mati hanya di jendela ini.",
+  "doctor_remote_ok": "Remote Control: tersedia dengan pengaturan ini.",
+  "doctor_remote_off": "Remote Control: tidak tersedia di sini - {why}.",
+  "doctor_base": "Permintaan dikirim ke: {where}.",
+  "doctor_rules": "Aturan yang berlaku di komputer ini: {sources}.",
+  "doctor_advisor_off": "Advisor: mati di sini - {why}.",
+  "policy_denied": "Kebijakan perusahaan tidak mengizinkan {vendor} ({why}).",
+  "crew_refused": "{member} tidak dijalankan: {why}.",
+  "gateway_people": "Gateway hanya untuk skrip dan CI: di baliknya orang akan kehilangan Remote Control dan aturan organisasi. Orang mendapat jendela profil sebagai gantinya.",
+  "local_none": "Tidak ada server model lokal yang menjawab di komputer ini (dicoba: {tried}).",
+  "local_load": "{model}: {single} token per detik untuk satu permintaan, {total} dengan {n} sekaligus - cukup untuk sekitar {people} orang yang bekerja dengan agen."
+}

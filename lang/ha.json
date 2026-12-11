@@ -1,0 +1,17 @@
+{
+  "name": "Hausa",
+  "banner_base_url": "A wannan taga Claude Code yana magana da {host}: Remote Control, zaman gajimare, mai ba da shawara da saitunan ƙungiyarku da sabar ke sarrafawa ba sa aiki a nan. Tagar Claude ɗinku ta yau da kullum tana riƙe da su duka.",
+  "banner_rules": "Dokokin wannan taga sun fito daga: {sources}.",
+  "banner_key": "Ana karanta maɓalli daga keychain na tsarin lokacin da aka buɗe tagar; ba a taɓa rubuta shi cikin fayil ba.",
+  "red_window": "Taga ja: samfurin yana aiki a wannan kwamfuta, gajimaren Ollama a kashe yake, kuma Claude Code ba ya aika waje wani abu da ba lallai ba ne. Remote Control a kashe yake a wannan taga kawai.",
+  "doctor_remote_ok": "Remote Control: yana nan da wannan saiti.",
+  "doctor_remote_off": "Remote Control: ba ya nan a nan - {why}.",
+  "doctor_base": "Ana aika buƙatu zuwa: {where}.",
+  "doctor_rules": "Dokokin da suka ɗaure wannan kwamfuta: {sources}.",
+  "doctor_advisor_off": "Mai ba da shawara: a kashe yake a nan - {why}.",
+  "policy_denied": "Manufar kamfani ba ta yarda da {vendor} ba ({why}).",
+  "crew_refused": "Ba a fara {member} ba: {why}.",
+  "gateway_people": "Gateway na rubutattun umarni da CI ne kawai: a bayansa mutane za su rasa Remote Control da dokokin ƙungiya. Maimakon haka, mutane suna samun taga ta bayanin martaba.",
+  "local_none": "Babu sabar samfuri ta gida da ta amsa a wannan kwamfuta (an gwada: {tried}).",
+  "local_load": "{model}: token {single} a cikin daƙiƙa guda don buƙata ɗaya, {total} idan {n} a lokaci ɗaya - ya isa ga mutane kusan {people} masu aiki da wakili."
+}

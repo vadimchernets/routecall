@@ -1,0 +1,17 @@
+{
+  "name": "አማርኛ",
+  "banner_base_url": "በዚህ መስኮት Claude Code ከ{host} ጋር ይነጋገራል፤ Remote Control፣ የደመና ክፍለ ጊዜዎች፣ አማካሪው እና በአገልጋይ የሚተዳደሩ የድርጅትዎ ቅንብሮች እዚህ አይሰሩም። የተለመደው የ Claude መስኮትዎ ሁሉንም እንደያዘ ነው።",
+  "banner_rules": "በዚህ መስኮት ያሉት ህጎች የሚመጡት ከ: {sources}።",
+  "banner_key": "ቁልፉ መስኮቱ ሲከፈት ከስርዓቱ የቁልፍ ቋት ይነበባል፤ በፋይል ውስጥ ፈጽሞ አይጻፍም።",
+  "red_window": "ቀይ መስኮት፦ ሞዴሉ በዚህ ኮምፒውተር ላይ ይሰራል፣ የ Ollama ደመና ጠፍቷል፣ Claude Code የማያስፈልግ ምንም ነገር ወደ ውጭ አይልክም። Remote Control በዚህ መስኮት ብቻ ጠፍቷል።",
+  "doctor_remote_ok": "Remote Control፦ በዚህ ቅንብር ይገኛል።",
+  "doctor_remote_off": "Remote Control፦ እዚህ አይገኝም - {why}።",
+  "doctor_base": "ጥያቄዎች የሚላኩት ወደ: {where}።",
+  "doctor_rules": "ይህንን ኮምፒውተር የሚያስሩ ህጎች፦ {sources}።",
+  "doctor_advisor_off": "አማካሪ፦ እዚህ ጠፍቷል - {why}።",
+  "policy_denied": "የኩባንያው ፖሊሲ {vendor}ን አይፈቅድም ({why})።",
+  "crew_refused": "{member} አልተጀመረም፦ {why}።",
+  "gateway_people": "ጌትዌይ ለስክሪፕቶችና ለ CI ብቻ ነው፤ ከኋላው ሰዎች Remote Control እና የድርጅቱን ህጎች ያጣሉ። ሰዎች በምትኩ የመገለጫ መስኮት ያገኛሉ።",
+  "local_none": "በዚህ ኮምፒውተር ላይ የሚመልስ የአካባቢ ሞዴል አገልጋይ የለም (የተሞከሩ፦ {tried})።",
+  "local_load": "{model}፦ ለአንድ ጥያቄ በሰከንድ {single} ቶከን፣ {n} በአንድ ጊዜ ሲሆኑ {total} - ከኤጀንት ጋር ለሚሰሩ ወደ {people} ሰዎች በቂ ነው።"
+}

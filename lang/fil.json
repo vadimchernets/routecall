@@ -1,0 +1,17 @@
+{
+  "name": "Filipino",
+  "banner_base_url": "Sa window na ito, nakikipag-usap ang Claude Code sa {host}: hindi gumagana rito ang Remote Control, mga cloud session, ang advisor at ang mga setting ng organisasyon ninyo na pinamamahalaan ng server. Nasa karaniwan ninyong Claude window ang lahat ng iyon.",
+  "banner_rules": "Ang mga patakaran sa window na ito ay galing sa: {sources}.",
+  "banner_key": "Binabasa ang key mula sa keychain ng system kapag binuksan ang window; hindi ito kailanman isinusulat sa file.",
+  "red_window": "Pulang window: tumatakbo ang modelo sa computer na ito, patay ang cloud ng Ollama, at walang ipinapadala palabas ang Claude Code na hindi kailangan. Patay ang Remote Control sa window na ito lang.",
+  "doctor_remote_ok": "Remote Control: available sa setup na ito.",
+  "doctor_remote_off": "Remote Control: hindi available dito - {why}.",
+  "doctor_base": "Pumupunta ang mga request sa: {where}.",
+  "doctor_rules": "Mga patakarang umiiral sa computer na ito: {sources}.",
+  "doctor_advisor_off": "Advisor: patay dito - {why}.",
+  "policy_denied": "Hindi pinapayagan ng patakaran ng kumpanya ang {vendor} ({why}).",
+  "crew_refused": "Hindi pinasimulan ang {member}: {why}.",
+  "gateway_people": "Ang gateway ay para lang sa mga script at CI: sa likod nito, mawawala sa mga tao ang Remote Control at ang mga patakaran ng organisasyon. Profile window ang ibinibigay sa mga tao.",
+  "local_none": "Walang sumasagot na lokal na model server sa computer na ito (sinubukan: {tried}).",
+  "local_load": "{model}: {single} token bawat segundo para sa isang request, {total} kapag {n} nang sabay - sapat para sa mga {people} taong gumagamit ng agent."
+}
